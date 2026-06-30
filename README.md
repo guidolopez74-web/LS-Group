@@ -1,0 +1,2 @@
+# LS-Group
+Plataforma LSoS
